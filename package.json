@@ -1,0 +1,43 @@
+{
+  "name": "curious-agent",
+  "version": "1.0.0",
+  "description": "Curious - the curiosity agent: proactively seeks information it doesn't have. Scans for knowledge gaps, seeks answers, learns facts.",
+  "license": "MIT",
+  "bin": {
+    "curious-agent": "bin/curious-agent.js"
+  },
+  "files": [
+    "bin/",
+    "agents/curious/",
+    "kit/acp_kit/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "acp",
+    "agent",
+    "ai-agents",
+    "curiosity",
+    "knowledge-gap",
+    "proactive",
+    "ascii-art",
+    "meme",
+    "discord",
+    "zed",
+    "gemini-cli"
+  ],
+  "author": {
+    "name": "mrfentmen"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/curious.git"
+  },
+  "homepage": "https://github.com/mrfentmen/curious",
+  "bugs": {
+    "url": "https://github.com/mrfentmen/curious/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
